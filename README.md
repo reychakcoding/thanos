@@ -1,3 +1,10 @@
+Note to my reviewer:
+Hi! Thanks for the feedback!! I'll make sure to get one of my friends as Doctor Doom. 
+I actually made this sword in Plasticity, and attatched a file of my sword.
+Blender doesn't really work for me as well as Plasticity and i don't even think Fusion works on my computer, so I had to use it.
+Sorry, and thanks again for the feedback!
+
+
 This is my Thanos sword!
 I am a big fan of Marvel and I really have wanted to have Thanos's Sword as it's like the most powerful weapon in the MCU and i think it looks really cool.
 I loved building this! This looks so professional and it's gonna be so cool to print/assemble.
@@ -7,6 +14,9 @@ I loved building this! This looks so professional and it's gonna be so cool to p
 <img width="759" height="516" alt="image" src="https://github.com/user-attachments/assets/12483096-efe4-4a43-8715-51e25280902f" />
 <img width="415" height="700" alt="image" src="https://github.com/user-attachments/assets/821826a7-85d8-4df2-b2d1-848ed700c977" />
 <img width="839" height="793" alt="image" src="https://github.com/user-attachments/assets/ec4ca73d-aff2-4be4-a38a-423808861624" />
+Assembly: 
+The assembly is bpretty straight forward. 
+In case you lose them, the dowels are unique to a specific part of the sword, so no assembly guide is really required.
 BOM:
 
 Metallic Aluminum Spray Paint
