@@ -17,6 +17,21 @@ I loved building this! This looks so professional and it's gonna be so cool to p
 Assembly: 
 The assembly is bpretty straight forward. 
 In case you lose them, the dowels are unique to a specific part of the sword, so no assembly guide is really required.
+Pics for assembly:
+<img width="933" height="833" alt="image" src="https://github.com/user-attachments/assets/471a3544-7b77-47ce-b044-776cea25edbe" />
+Print the parts labeled "2x" twice. 
+Step 1:Connect both parts on plate 1 to both plate 4s.
+<img width="329" height="543" alt="image" src="https://github.com/user-attachments/assets/07d3f759-5b4e-4193-b3f8-61d2bf36238c" />
+Step 2:Connect those combined parts to both plate 7s.
+<img width="315" height="783" alt="image" src="https://github.com/user-attachments/assets/57d966de-2ef7-4e99-be31-41d83affd6ac" />
+Step 3:Connect those parts to both plate 5s.(ignore hilt 2 in image)
+<img width="522" height="875" alt="image" src="https://github.com/user-attachments/assets/63abc21a-8459-4406-a56d-c6b766880d6d" />
+Step 4:Connect both hilts to each other. (ignore plate 5)
+<img width="514" height="511" alt="image" src="https://github.com/user-attachments/assets/04e0f4d2-451a-40ec-a3b2-7e0c7a3e898f" />
+Step 5:Connect the hilts to the blade parts you made in steps 1-3.
+<img width="935" height="839" alt="image" src="https://github.com/user-attachments/assets/9af5ed2b-c94f-4755-bda5-74178b545d7a" />
+Step 6: Enjoy!
+
 BOM:
 
 Metallic Aluminum Spray Paint
