@@ -1,8 +1,8 @@
 Note to my reviewer:
 Hi! Thanks for the feedback!! I'll make sure to get one of my friends as Doctor Doom. 
-I actually made this sword in Plasticity, and attatched a file of my sword.
-Blender doesn't really work for me as well as Plasticity and i don't even think Fusion works on my computer, so I had to use it.
-Sorry, and thanks again for the feedback!
+I attached a .stp file of my sword. I also updated the .readme with an assembly.
+I added the printable parts file, too.
+Thanks again for the feedback, and merry christmas!
 
 
 This is my Thanos sword!
