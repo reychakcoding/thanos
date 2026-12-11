@@ -33,7 +33,7 @@
 
 **1.02h**
 
-I built the blocky version of the blade. I'm guessing this is what plasticity excels at, this came out pretty good for a beginner like me. i kept all the details on the outside and it looks really good.
+I built the blocky version of the blade. I'm guessing this is what plasticity excels at, this came out pretty good for a beginner like me. i kept all the details on the outside and it looks really good. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/eGQN5Pu9FyCbCeTHIOSGFfpxN7YBQy9Z/e496216f72e7e1e7e2287058c83d61c79ac91fa626ee4cfb217b258522cd3419.png)
 
@@ -103,7 +103,7 @@ i got some of the smaller details like the inside parts down, i used boolean(q) 
 
 **0.2h**
 
-I 3d printed the model I had in plasticity and I was looking for any defects that could affect the actual sword. I printed a smaller version(still pretty big) and I found that the sword was too thin at the points with recesses, so I made the sword 1.25x in height.
+I 3d printed the model I had in plasticity and I was looking for any defects that could affect the actual sword. I printed a smaller version(still pretty big) and I found that the sword was too thin at the points with recesses, so I made the sword 1.25x in height. 
 
 ![WIN_20261107_18_28_58_Pro](https://halflife.hackclub-assets.com/sessions/eGQN5Pu9FyCbCeTHIOSGFfpxN7YBQy9Z/9f5906901f256b86b1e404ada1e20d3fbfab7094f1cb99b6dc1f7ffddd188b84.jpg)
 
@@ -130,7 +130,7 @@ OTHER vents:
 
 ![image](https://halflife.hackclub-assets.com/sessions/eGQN5Pu9FyCbCeTHIOSGFfpxN7YBQy9Z/84943f3e94343112e2c4a2b44ce821aea6e92ef3f1a32c90740bd97e6bce5382.png)
 
-Linear Array Error:
+Linear Array Error: 
 
 ![image](https://halflife.hackclub-assets.com/sessions/eGQN5Pu9FyCbCeTHIOSGFfpxN7YBQy9Z/bd0a7bff54cca6d7ee60a6347317148c22081567e1d79a76da4f9f370d415a78.png)
 
@@ -181,7 +181,7 @@ The guard will be barely rescaled as it is mainly the female connector part.
 
 **1.2h**
 
-I made the guard even more accurate- i realised that whenever i would inevitably upscale the blade due to it only having female connector pieces for tolerances, the small line thing that i said was "perfect" before would be too big and so I wouldn't be able to slide it in like i thought. :\ I just made the full guard male.
+I made the guard even more accurate- i realised that whenever i would inevitably upscale the blade due to it only having female connector pieces for tolerances, the small line thing that i said was "perfect" before would be too big and so I wouldn't be able to slide it in like i thought. :\ I just made the full guard male. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/eGQN5Pu9FyCbCeTHIOSGFfpxN7YBQy9Z/f0810680e0c9d0a6edd5605c4bdef6b78e4da42cf8576fceb2d823c5f740d105.png)
 
@@ -208,7 +208,7 @@ I only have to mirror the parts and make connecting pins/a hole for a metal rod.
 **0.63h**
 
 I finished everything!!!
-I made holes and connectors for all the parts of the blade, and I connected the hilt and the guard. I sliced the blades and used Bambu Studio's automatic connector feature which saved me like 15 minutes.
+I made holes and connectors for all the parts of the blade, and I connected the hilt and the guard. I sliced the blades and used Bambu Studio's automatic connector feature which saved me like 15 minutes. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/eGQN5Pu9FyCbCeTHIOSGFfpxN7YBQy9Z/bb7946f60238157dd834983351e3a48d445d1d0bf4fd06e53b62ab1151300785.png)
 
